@@ -81,7 +81,7 @@ Table Relationships
 | Users ↔ Events | M:N | M:N | A user can book many events and an event can have many users. The bookings table sits in the middle and holds extra data such as ticket quantity, total price and status. |
 
 
-## ERD [https://tinyurl.com/5d539nr4]
+## ERD [https://tinyurl.com/3ybrhrw9]
 
 ## queries.sql Explanation
 
@@ -170,7 +170,7 @@ The result is sorted by revenue in descending order (highest first). If two even
 
 
 
-**Video Link:** [https://tinyurl.com/5d539nr4]
+**Video Link:** [https://tinyurl.com/mu2tpff2]
 
 ---
 
